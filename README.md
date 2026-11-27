@@ -143,7 +143,7 @@ These are early results from a personal working environment, not enterprise-scal
 
 ## 8. Getting started
 
-Generic templates are coming soon in [`/templates`](./templates):
+Generic templates are in [/templates](./templates):
 
 | Template | Purpose |
 | --- | --- |
